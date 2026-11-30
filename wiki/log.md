@@ -8,6 +8,9 @@ updated: 2026-11-30
 
 > 📦 2026-09-30 이전 이력은 [[log-아카이브-2026-06-09]]로 옮겼다(2026-10-28, 원문 그대로). 월별 이력이 커지면 같은 방식으로 분기 단위 아카이브를 만든다.
 
+## [2026-11-30] 자료넣기 | CogInsight Generator v0.17.1 릴리스(관리자 접근 서버 측 차단)
+- 📄 프론트에 박힌 master/master + admin-* 서버 검사 0으로 anon key만으로 결과·테스터 명부 접근 가능하던 보안 문제 해결. 사용자 결정: 관리자도 이메일 OTP + Auth app_metadata.role=admin(sjpark@ 1명). `_shared/adminGuard.ts`, results·derive-assets 로그인 필요, 로그인 후 레퍼런스 재로드(PR #148). 프로덕션 함수 11종 배포·anon 401 실측, Vercel·사내 서버, tag·Release, 개요 페이지 관리자 탭·아티팩트 v37. [[CogInsight-Generator]] 갱신.
+
 ## [2026-11-30] 자료넣기 | CogInsight Generator v0.17.0 릴리스(자연어 추출 원문 보존)
 - 📄 마감 측정 6회 평균 dev 30.2/34·heldout 24.0/39(v0.16.0 기준선 0/34·1/39). 같은 날 dev-07 덧붙임 갈래 되살리기(`splitDeclaredAppends`, V2 Craft `assemble.ts` endPath 참고) 추가 — P5 heldout 22.0→23.7. 규칙 7행 Management API 적용+repair, 엣지 3종 배포, PR #144·#145, tag·Release, Vercel·사내 서버, 개요 페이지·아티팩트 v36. 버전 번호 정리(PR #146): 묻고 찾기 v0.18.0, 오류 검사 v0.19.0, 다이어그램 v0.20.0. [[CogInsight-Generator]] 현재 프로덕션·버전표 2곳 갱신.
 
