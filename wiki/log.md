@@ -8,6 +8,9 @@ updated: 2026-11-30
 
 > 📦 2026-09-30 이전 이력은 [[log-아카이브-2026-06-09]]로 옮겼다(2026-10-28, 원문 그대로). 월별 이력이 커지면 같은 방식으로 분기 단위 아카이브를 만든다.
 
+## [2026-11-30] 자료넣기 | CogInsight Generator v0.17.0 릴리스(자연어 추출 원문 보존)
+- 📄 마감 측정 6회 평균 dev 30.2/34·heldout 24.0/39(v0.16.0 기준선 0/34·1/39). 같은 날 dev-07 덧붙임 갈래 되살리기(`splitDeclaredAppends`, V2 Craft `assemble.ts` endPath 참고) 추가 — P5 heldout 22.0→23.7. 규칙 7행 Management API 적용+repair, 엣지 3종 배포, PR #144·#145, tag·Release, Vercel·사내 서버, 개요 페이지·아티팩트 v36. 버전 번호 정리(PR #146): 묻고 찾기 v0.18.0, 오류 검사 v0.19.0, 다이어그램 v0.20.0. [[CogInsight-Generator]] 현재 프로덕션·버전표 2곳 갱신.
+
 ## [2026-11-30] 자료넣기 | 자동 위키화 (daily crawl) — naver-2026-11-30
 - 📄 `raw/ai-digest/naver-2026-11-30.md` (NaverSearch 미연결 → WebSearch 대체 수집) 위키화. 멀티에이전트 조정 인프라 병목·Agent-Building Agent·에이전틱 AI 42% 계획·에이전트노믹스·추론 시간 스케일링·Claude 9,650억·Zapier/Make/n8n 비교 등 20개 항목 정리. 🧠 W49-01·02는 W46-01·02 "조정 인프라 병목" 반복 신호로 처리.
 - 영향: [[AI-주간-소식-2026-W49]](신규 작성), [[index]](W49 한 줄 등록).
