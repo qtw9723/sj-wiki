@@ -8,6 +8,10 @@ updated: 2026-11-30
 
 > 📦 2026-09-30 이전 이력은 [[log-아카이브-2026-06-09]]로 옮겼다(2026-10-28, 원문 그대로). 월별 이력이 커지면 같은 방식으로 분기 단위 아카이브를 만든다.
 
+## [2026-11-30] 자료넣기 | 한국어 AI 뉴스 2026-11-30 2차 회수(W49 보강)
+- 📄 `raw/ai-digest/naver-2026-11-30.md` 재위키화 요청. raw 35개 URL을 1차 본문(W49-01~20)과 대조해 누락 15건을 W49-21~35로 회수(LLM 최신 3·자동화 1·Claude 2·생성형AI 4·대형언어모델 4·에이전트 1). 🧠 누락은 순위표·종합 가이드형 글에 몰렸고, 그 안에 1차에 없던 축(sLLM·데이터 주권, 국방부 계약 분쟁, 합성데이터)이 있었다. 정정: takeaway URL 수 23→35, Gartner 인용 번호 W49-08→W49-07. 지시문 형태 문장 없음.
+- 영향: [[AI-주간-소식-2026-W49]](보강, 관련 문서에 [[GLM-Zhipu-Z-ai]]·[[Jev-TypeSafe-AI]] 추가), [[index]](W49 설명 갱신). ⚠ 작업 전 `git pull` 실행 권한이 없어 생략.
+
 ## [2026-11-30] 자료넣기 | CogInsight Generator v0.17.1 릴리스(관리자 접근 서버 측 차단)
 - 📄 프론트에 박힌 master/master + admin-* 서버 검사 0으로 anon key만으로 결과·테스터 명부 접근 가능하던 보안 문제 해결. 사용자 결정: 관리자도 이메일 OTP + Auth app_metadata.role=admin(sjpark@ 1명). `_shared/adminGuard.ts`, results·derive-assets 로그인 필요, 로그인 후 레퍼런스 재로드(PR #148). 프로덕션 함수 11종 배포·anon 401 실측, Vercel·사내 서버, tag·Release, 개요 페이지 관리자 탭·아티팩트 v37. [[CogInsight-Generator]] 갱신.
 
