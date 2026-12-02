@@ -8,6 +8,9 @@ updated: 2026-12-02
 
 > 📦 2026-09-30 이전 이력은 [[log-아카이브-2026-06-09]]로 옮겼다(2026-10-28, 원문 그대로). 월별 이력이 커지면 같은 방식으로 분기 단위 아카이브를 만든다.
 
+## [2026-12-02] 자료넣기 | 자동 위키화 (daily crawl) — naver-2026-12-02
+- 📄 `raw/ai-digest/naver-2026-12-02.md`(16건 신규) → [[AI-주간-소식-2026-W49]] W49-55~70 추가. 12/02 핵심: IITP "경쟁축 모델→플랫폼 운영"(W49-57), Claude 11월 업데이트 Personal Finance·Meetings·Manufacturing(W49-55), 메가존클라우드 'AI 지휘자' 오케스트레이션(W49-58), 카카오 Kanana-2 오픈소스(W49-56), PwC 삼일 에이전트 인 액션(W49-67). 🧠 W49 취합: sources 3개(11/30·12/01·12/02), 총 70항목. 영향: W49, [[index]](sources 보강).
+
 ## [2026-12-02] 자료넣기 | KISA 2026-12-02 4건 위키화 대조 + 의외의 연결점
 - 📄 `raw/security/kisa-2026-12-02.md`를 원문과 대조해 [[보안공지-2026-12]]를 보강했다. Vite 영향 구간 표, Jenkins·Struts·WP Rocket 영향 버전, WP Rocket 유형 불일치 ⚠를 넣었다. 🧠 연결점 7개: Vite ↔ [[공통-기술스택]]·`--omit=dev` 사각지대([[보안-대응-2026-11-npm-의존성-일괄-보완]])·[[mailer]] 개발 서버, Path Traversal 3연속 ↔ [[websdk-test]], Gradle XXE ↔ [[delivery-smarthub]] .docx 파싱 등. 역링크는 공통-기술스택·npm 보완 페이지에 추가했다. 지시문 형태의 문장은 없었다.
 
