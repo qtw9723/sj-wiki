@@ -3,10 +3,13 @@ title: 작업 이력 (Log)
 category: 시스템
 tags: [log, 이력]
 created: 2026-06-10
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 > 📦 2026-09-30 이전 이력은 [[log-아카이브-2026-06-09]]로 옮겼다(2026-10-28, 원문 그대로). 월별 이력이 커지면 같은 방식으로 분기 단위 아카이브를 만든다.
+
+## [2026-12-02] 자료넣기 | KISA 2026-12-02 4건 위키화 대조 + 의외의 연결점
+- 📄 `raw/security/kisa-2026-12-02.md`를 원문과 대조해 [[보안공지-2026-12]]를 보강했다. Vite 영향 구간 표, Jenkins·Struts·WP Rocket 영향 버전, WP Rocket 유형 불일치 ⚠를 넣었다. 🧠 연결점 7개: Vite ↔ [[공통-기술스택]]·`--omit=dev` 사각지대([[보안-대응-2026-11-npm-의존성-일괄-보완]])·[[mailer]] 개발 서버, Path Traversal 3연속 ↔ [[websdk-test]], Gradle XXE ↔ [[delivery-smarthub]] .docx 파싱 등. 역링크는 공통-기술스택·npm 보완 페이지에 추가했다. 지시문 형태의 문장은 없었다.
 
 ## [2026-12-02] 자료넣기 | KISA 보안공지 자동 수집 4건 (점검 권장 4)
 - 📄 `raw/security/kisa-2026-12-02.md` 보관, [[보안공지-2026-12]]에 요약 추가. 🧠 등급은 자동 분석(security_watch.py).
