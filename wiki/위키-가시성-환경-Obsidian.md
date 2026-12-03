@@ -4,7 +4,7 @@ category: 도구/스킬
 tags: [obsidian, 시각화, 지식관리, 위키운영, 플러그인, graphify, exaone, 포트폴리오, 자동화안전]
 sources: [2026-11-09~10 작업 세션 기록, "sj-wiki 커밋 bf8e9fb·878dea3·22812be·ae4e184·f3cbf7d·1f569f2·7078252·3b13dc7·5fbe1ee·5646a1a", .obsidian/graph.json, .obsidian/snippets/category-link-colors.css, wiki/위키-보기.base]
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-03
 ---
 
 > [!tip] 핵심 takeaway (포트폴리오 관점)
@@ -88,6 +88,7 @@ SORT updated DESC
 
 ## 관련 문서
 - [[위키-건강검진-리포트]] — 주간 점검과 EXAONE 연결 제안 결과가 실리는 곳(§2의 사람-루프)
+- [[AI-주간-소식-2026-W49]] — W49-79 K-EXAONE 글로벌 top 10·격차 2.7%, W49-86 K-EXAONE 2.0 오픈소스 공개: 연결 제안 단계에 쓰는 모델의 외부 성능 근거(약관 조건은 별개, 2026-12-03 추가)
 - [[에이전트-자동화-도구]] — 이 vault의 수집·위키화 파이프라인 실측. 보는 층이 이 자동화와 충돌하지 않아야 한다는 §3-1의 근거
 - [[프로젝트-포트폴리오]] — 포트폴리오에서 "지식 관리 자동화" 사례로 인용할 대상
 - [[게임요소-라이브러리]] — Bases 보기를 먼저 쓴 사례이자, 고정 링크 58개를 정리한 대상
