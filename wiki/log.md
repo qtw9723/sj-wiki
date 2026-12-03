@@ -20,6 +20,9 @@ updated: 2026-12-03
 ## [2026-12-03] 자료넣기 | KISA 보안공지 자동 수집 3건 (점검 권장 2)
 - 📄 `raw/security/kisa-2026-12-03.md` 보관, [[보안공지-2026-12]]에 요약 추가. 🧠 등급은 자동 분석(security_watch.py).
 
+## [2026-12-03] 갱신 | CogInsight Generator v0.18.2 패치 릴리스
+- 📄 사용자 보고(바로 찾기가 노드 "데이터"·set value를 못 찾음)를 고쳐 PR #152·tag v0.18.2로 배포. 엣지 bot-ask·bot-map, Vercel·사내 0.18.2, 개요 페이지·아티팩트 v40·[[CogInsight-Generator]] 버전표.
+
 ## [2026-12-03] 갱신 | CogInsight Generator v0.18.1 패치 릴리스
 - 📄 사내 서버(http)에서 기존 챗봇 올리기가 `reading 'digest'`로 멈추던 것(v0.9.0부터, `crypto.subtle`은 보안 컨텍스트 전용)을 고쳐 PR #150·tag v0.18.1로 배포. Vercel·사내 서버 0.18.1 확인, 개요 페이지·아티팩트 v39·[[CogInsight-Generator]] 버전표 갱신.
 
