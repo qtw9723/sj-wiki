@@ -4,7 +4,7 @@ category: 도구/스킬
 tags: [mcp, 커넥터, cowork, 도구, 자동화, 본인정보, 스킬공격면, 권한최소화, 프롬프트인젝션, 되돌림추적, 게이트웨이, 사용량가시성, 멀티모델전환비용, 자격증명소유권]
 source: raw/my-connectors-and-techstack.md (회사 섹션 포함 원본은 sj-wiki-work vault로 이동), raw/ai-digest/2026-09-01.md (§4 스킬 공격면), raw/ai-digest/naver-2026-09-03.md (§5 MCP 시장 인프라화·게이트웨이 층), raw/ai-digest/naver-2026-09-06.md (§5-4 멀티 모델 전환 비용), raw/ai-digest/naver-2026-09-08.md (§5-5 키 소유권), raw/ai-digest/naver-2026-09-11.md (§5-7 커넥터 판단 기준, §5-8 격리 vs 유연화), raw/ai-digest/naver-2026-10-09.md (§4 업계 전망 — 프롬프트 인젝션·유출), raw/ai-digest/naver-2026-10-11.md (§5-5 우려 86% → 금융권 실제 사건 · §5 Paper2Agent MCP 서버 자동 생성), raw/ai-digest/naver-2026-10-25.md (§4 공개 MCP 서버 1만5천 개 스캔 노출)
 created: 2026-06-09
-updated: 2026-10-25
+updated: 2026-12-08
 ---
 
 > [!tip] 핵심 takeaway
@@ -181,3 +181,4 @@ KakaoMap(장소·길찾기) / KakaotalkCal(캘린더·할일) / KakaotalkChat(�
 - 🆕 🔥 🚨 [[AI-주간-소식-2026-W36]] — (W36-EN4) SkillSafetyBench(스킬 = 파일·도구·메모리·실행 접근 = 공격면) · (W36-EN7) Logos(cross-process bus · tracked inverse) · (W36-EN6) 오프라인 검증 가능한 증거 번들 · **🆕 (KR-W36-58) 국내 매체가 MCP를 「핵심」으로 명시** · **🆕 (KR-W36-67) NDS n.AI Gateway = 사용량·비용 가시성 컨트롤 타워(§5)** · **🆕 (KR-W36-78) F5 가드레일+레드팀 = 검증 축(§5-1)** · **🆕 (KR-W36-76) 환각 = 인출 실패 → 모델 핀보다 인출 설계(§5-2)** · **🆕 (KR-W36-71) PAIR = 로컬 모델 층 확대(§5-2)** · **🆕 🚨 (KR-W36-82) AI 블랙아웃 + (KR-W36-89) SecFlow 멀티 모델 공격 + (KR-W36-86) 국내 챗GPT 94% 집중 = 모델 단일 의존 리스크(§5-3)**
 - 🆕 🚨 [[AI-주간-소식-2026-W35]] — (KR-W35-108) Claude Code Opus 5 Auto Mode 프롬프트 인젝션 60~80% · (W35-EN37) 조직 경계를 넘는 에이전트 위험 프레임워크
 - 🆕 [[CLAUDE]] — §1(입력 차단)과 스킬 권한 최소화(실행 제한)는 **다른 층**이며 서로를 대체하지 않는다
+- [[보안공지-2026-12]] — 12-08 NVIDIA GPU 드라이버 CVE 3건: §5-2 "로컬 경로 1개 확보"를 실행하면 Windows GeForce 드라이버(CVE-2026-47500, 해결 610.60·616.56)가 패치 대상이 된다 → 도입 체크리스트에 "GPU 드라이버 버전 확인" 한 줄
