@@ -3,10 +3,14 @@ title: 작업 이력 (Log)
 category: 시스템
 tags: [log, 이력]
 created: 2026-06-10
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 > 📦 2026-09-30 이전 이력은 [[log-아카이브-2026-06-09]]로 옮겼다(2026-10-28, 원문 그대로). 월별 이력이 커지면 같은 방식으로 분기 단위 아카이브를 만든다.
+
+## [2026-12-10] 자료넣기 | kisa-2026-12-10 원문 대조 위키화 (TeamViewer·MS 정기·.NET·SAP)
+- 📄 `raw/security/kisa-2026-12-10.md` 4건(CVE 9개)을 [[보안공지-2026-12]] §12-10에서 원문과 대조했다. TeamViewer 표(12-07 해결선과 비교), MS 정기 업데이트 표, .NET Framework OS별 표·FAQ 요점, SAP CVE×노트 표를 추가했다. 자동 요약의 ".NET 공격 확인"(수집기 KEV)·"SAP 최고 심각도"(수집기 CVSS)는 출처대로 구분했다. ⚠ MS 정기 공지 raw가 Dynamics 365 행에서 잘렸다.
+- 🧠 의외의 연결점: TeamViewer 재공지로 [[보안-대응-PHP2Shell-Node-2026-10]] 재패치 규칙이 처음 실제로 발동했다. 원격 지원 도구 네 번째는 [[SmartHub-모듈-보안-레벨-설계]] L3, SAP CommonCryptoLib·TeamViewer SDK는 번들 구성 요소 축([[보안-대응-2026-11-런타임-DB-라이브러리]])에 연결했다. 12-09 Exchange 항목은 열어 둔다. takeaway·관련 문서·[[index]] 줄·SmartHub 근거 1줄을 갱신했다. 지시문 형태의 문장은 없었다. ⚠ 작업 전 `git pull --rebase`는 권한 거부로 실행하지 못했다.
 
 ## [2026-12-10] 자료넣기 | KISA 보안공지 자동 수집 4건 (점검 권장 3)
 - 📄 `raw/security/kisa-2026-12-10.md` 보관, [[보안공지-2026-12]]에 요약 추가. 🧠 등급은 자동 분석(security_watch.py).
