@@ -8,6 +8,11 @@ updated: 2026-12-11
 
 > 📦 2026-09-30 이전 이력은 [[log-아카이브-2026-06-09]]로 옮겼다(2026-10-28, 원문 그대로). 월별 이력이 커지면 같은 방식으로 분기 단위 아카이브를 만든다.
 
+## [2026-12-11] 자료넣기 | 자동 위키화 (daily crawl) — W50 12/11 보강
+- 📄 대상: `raw/ai-digest/naver-2026-12-11.md` (한국어 WebSearch 수집 18건).
+- 📄 W50-29~33 (5건 🆕) 수록: claudeai.guide(Fable 5.2/Mythos 5.2 + Design 12/14 사이트 종료 + Apple Watch) · deeplearning.ai(미국 Claude 수출 통제 해제) · the-decoder.com(Claude 장시간 작업 과도 신중함 Anthropic 해명) · aiagentstore.ai(한컴 Agentic OS) · creati.ai(UCSF 의료 연구 2026-02). 중복 11건(61%) 처리.
+- 영향 페이지: `wiki/AI-주간-소식-2026-W50.md` (source 보강·updated·12/11 대조·취약 추가·관련 문서 갱신).
+
 ## [2026-12-11] 자료넣기 | KISA 보안공지 2026-12-11 위키화 대조 (Node 재조치·MongoDB 재패치)
 - [[보안공지-2026-12]] §12-11 5건(CVE 17개)을 원문과 대조: Node·커널·MongoDB·ColdFusion·Fortinet 영향 구간 표, 계열 해결선 공백 ⚠, 자동 요약 자산 문장 3줄 일반화, 의외의 연결점(Node 3개월 연속 재조치·MongoDB 재패치 규칙 2번째 발동·Fortinet 반대 사례·신뢰 검증 결함), takeaway 1줄 추가.
 - 역링크: [[보안-대응-2026-11-런타임-DB-라이브러리]] 관련 문서. index 한 줄 갱신. 지시문 형태의 문장 없음.
