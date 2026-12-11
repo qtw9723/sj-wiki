@@ -24,7 +24,7 @@ updated: 2026-12-01
 - [[내-프로필]] — 커리어·강점·현재 관심사 (모든 답변의 관점 기준)
 
 ### AI / 업계 동향
-- [[AI-주간-소식-2026-W50]] — 12/07~09. 79건 재대조: 🔁 54·첫 URL 25(W50-01~23). 새 사실: Projects 12/9(공식 노트 확인)·AI for All 12/15·카나나 멀티모달·단일 에이전트 비용 86% 절감 연구
+- [[AI-주간-소식-2026-W50]] — 12/07~11. 새 사실: Projects 12/9·AI for All 12/15·단일 에이전트 비용 86% 절감·에이전트 마켓플레이스·Claude overcaution 해명·Design 12/14 종료·한컴 Agentic OS
 - [[AI-주간-소식-2026-W49]] — 11/30~. 멀티에이전트 병목=조정 인프라, 구글 I/O 에이전틱 시대, K-EXAONE 2.0·국내 AI 예산, 에이전트 보안 위협, 경량 모델 10~50배 절감↔W47 비용 급증, BCG 전략 25%p vs 도구 5%p. 12/02: 메가존 AI 지휘자, PwC·KPMG ROI 보고서, 국가대표 AI 1차 평가·소버린 AI↔저작권. 12/03: K-EXAONE top 10·2.0 오픈소스, 안랩 AI 공격 1순위. 12/04: 한국 생성형AI 병용 일상화(29건 중 25건은 같은 주 URL 재수집) (91항목)
 - [[AI-주간-소식-2026-W48]] — 11/23~. Claude Code v2.1.329·Self-hosted Managed Agents, IITP "경쟁축→플랫폼 운영", Opus 5.5 기본 모델, DeepSeek 90% 인하·EXAONE 4.5 오픈 웨이트, 11/28 에이전트 신뢰성=Edge Case, 11/29 티켓 82% 자동화·Kanana-2
 - [[AI-주간-소식-2026-W47]] — 11/16~ 주. Claude Messages API 메시지 스레드, Anthropic ARR $65B·IPO, 에이전트 운영 안정성 3항목(실패 기록·중단 권한·복구), 멀티에이전트 보안 패턴, Kimi K3 코딩 1위, 국내 AI 재편(K-EXAONE·IAFM·AI 기본법), 비동기 자동화, Claude 수출 통제 해제, 소버린 AI 2.0(운용 연속성), IDC 40% 분모 3종 주의, Claude Ramp 기업용 LLM 1위, 기업 AI 승부처=거버넌스, 11월 모델 지형(GPT-6.2·Gemini 4·Qwen4-Max), Agentic Pay·위임 동의 규제, Claude 'Office Party' 취약점
@@ -50,7 +50,7 @@ updated: 2026-12-01
 - [[AI-주간-소식-2026-W26]] — 2026 W26 (6/22~6/28): Instruction Bleed(프롬프트 모듈 간 간섭) · OpenAI Daybreak(Codex Security·GPT-5.5-Cyber) · GPT-5.6 Sol 프리뷰 · Gemini 3.5 Flash 컴퓨터 사용 · Semantic Early-Stopping · 삼성 ChatGPT+Codex 전사 배포
 - [[AI-주간-소식-2026-W25]] — 2026 W25 (6/15~6/21): OpenAI Ona 인수·파트너 네트워크 · WorkBench 2026 · MASLab · Gemini 실시간 번역 · 에이전트 신뢰성/평가(LegalHalluLens·평가 인식·제안-검증 구조) · DRFLOW · 🇰🇷국내(앤트로픽 서울 오피스·네이버 Claude Code 도입·더존비즈온 도메인특화·포스코DX 1인 N에이전트)
 - [[AI-주간-소식-2026-W24]] — 2026 W24 (6/8~6/12): OpenAI IPO S-1 · Codex 실사례 · Gemma 4 12B · 멀티에이전트 안전 $10M
-- [[Claude-Code-업데이트-동향]] — Claude Code W18~W22 업데이트(workflows·security plugin) + 7/29 보강, 모델 라인 Opus 4.8 → Claude 5 계열 전환, 11월 Fable 5.2·Sonnet 4.5 은퇴·시크릿 노출 사고. ⚠ W23~ 본문은 stale
+- [[Claude-Code-업데이트-동향]] — Claude Code W18~W22 업데이트(workflows·security plugin) + 7/29 보강, 모델 라인 Opus 4.8 → Claude 5 계열 전환, 11월 Fable 5.2·Sonnet 4.5 은퇴·시크릿 노출 사고, 12월 Design 종료·overcaution 해명. ⚠ W23~ 본문은 stale
 
 ### 도구 / 스킬
 - [[공통-기술스택]] — 개인 프로젝트 주력 스택(React19·Vite8·Tailwind4·Supabase) + 에이전트 운영 비용식(호출수×토큰×(1−캐시적중률)), 가격·릴리스 추적 소스

@@ -8,6 +8,12 @@ updated: 2026-12-11
 
 > 📦 2026-09-30 이전 이력은 [[log-아카이브-2026-06-09]]로 옮겼다(2026-10-28, 원문 그대로). 월별 이력이 커지면 같은 방식으로 분기 단위 아카이브를 만든다.
 
+## [2026-12-11] 자료넣기 | W50 12/11 수동 재대조 (naver-2026-12-11.md)
+- 📄 같은 날 자동 패스 결과를 18건 전수 URL Grep으로 재대조. 검산 18 = 🔁 9 + 🆕 9(자동 11+7 정정). 🔁율은 50%.
+- ✏️ 정정: W50-30 수출 통제는 W48에 같은 URL이 있어 🔁. Fable 5.2/Mythos 5.2는 W46 기록 재수집(출시일 11/9 vs 11/10 ⚠). buttondown ai-tldr는 🆕 URL. W24 계보 링크는 W37·W40·W31로 고침. "조심→중단"·"Claude Code Artifact"는 raw에 없는 풀이라 고침. "주 마지막 날" 오류 수정. 자동 패스가 밀어낸 재대조 메모 4줄을 원래 절로 복귀.
+- 🧠 보강: 한컴 Agentic OS를 W35 KR-W35-07(문서 파싱)의 다음 칸으로 연결. pytorch.kr Slack 토픽은 W34·W35 🔁.
+- 영향: [[AI-주간-소식-2026-W50]] · [[Claude-Code-업데이트-동향]](§12/11 절 신설) · index(W50·Claude Code 줄). 지시문 형태 문장 없음.
+
 ## [2026-12-11] 자료넣기 | 자동 위키화 (daily crawl) — W50 12/11 보강
 - 📄 대상: `raw/ai-digest/naver-2026-12-11.md` (한국어 WebSearch 수집 18건).
 - 📄 W50-29~33 (5건 🆕) 수록: claudeai.guide(Fable 5.2/Mythos 5.2 + Design 12/14 사이트 종료 + Apple Watch) · deeplearning.ai(미국 Claude 수출 통제 해제) · the-decoder.com(Claude 장시간 작업 과도 신중함 Anthropic 해명) · aiagentstore.ai(한컴 Agentic OS) · creati.ai(UCSF 의료 연구 2026-02). 중복 11건(61%) 처리.
