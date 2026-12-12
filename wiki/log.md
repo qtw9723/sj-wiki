@@ -8,6 +8,12 @@ updated: 2026-12-12
 
 > 📦 2026-09-30 이전 이력은 [[log-아카이브-2026-06-09]]로 옮겼다(2026-10-28, 원문 그대로). 월별 이력이 커지면 같은 방식으로 분기 단위 아카이브를 만든다.
 
+## [2026-12-12] 자료넣기 | W50 12/12 수동 재대조 (naver-2026-12-12.md)
+- 📄 같은 날 자동 패스 결과를 23건 전수 URL Grep으로 재대조. 검산 23 = 🔁 17 + 🆕 6(자동 20+3 정정). 🔁율은 87%가 아니라 74%.
+- ✏️ 정정: W50-36 법률 리더 채용은 W47-36 같은 URL(🔁). maven/370은 W50-11 🔁, pytorch.kr 10581은 12/11 raw와 같은 URL. thealpha·devtools·lmmarketcap 12월 아카이브·aiagentstore 2025-12-30은 🆕 URL. aimatters 수록 주차는 W45·W46. raw에 없는 "Soul document" 표현 제거. "주 후반 심화 패턴" 주장은 근거 없음으로 표시.
+- 🧠 보강: 🔁 URL 속 새 문장(OpenAI 코리아–삼성SDS 채널 파트너 추진, Cursor 에이전트 스웜)과 GPT-6.1 Terra 이름 수록. Gemini 4 Argon 출시(W43)→Arena 1위(W45)→12/15 종료로 약 두 달 수명을 이어 모델 ID 하드코딩 금지 근거로 정리. 근본 문서 업데이트를 Claude-Code §⑦ 새 헌법과 연결(같은 문서인지는 ⚠). pytorch.kr 요약의 날짜 모순(6월 글에 8월 연구) ⚠.
+- 영향: [[AI-주간-소식-2026-W50]] · [[Claude-Code-업데이트-동향]](§12/12 절 신설, source·updated) · index(W50·Claude Code 줄). 지시문 형태 문장 없음. ⚠ 작업 전 `git pull --rebase`는 권한 거부로 실행하지 못함.
+
 ## [2026-12-12] 자료넣기 | 자동 위키화 (daily crawl) — W50 12/12 보강
 - 📄 대상: `raw/ai-digest/naver-2026-12-12.md` (한국어 WebSearch 수집 23건).
 - 📄 W50-34~36 (3건 🆕) 수록: LLM Meter Dec5(Gemini 4 Argon 12/15 종료·Anthropic 연기→2027-01·OpenAI GPT-5·o3 API 종료) · Anthropic Claude 설립 헌장 업데이트 · Anthropic 과학·제약 전담 법률 리더 채용. 중복 20건(87%) 처리.
