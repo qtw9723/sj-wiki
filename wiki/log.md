@@ -8,6 +8,9 @@ updated: 2026-12-16
 
 > 📦 2026-09-30 이전 이력은 [[log-아카이브-2026-06-09]]로 옮겼다(2026-10-28, 원문 그대로). 월별 이력이 커지면 같은 방식으로 분기 단위 아카이브를 만든다.
 
+## [2026-12-17] 자료넣기 | KISA 보안공지 자동 수집 2건 (점검 권장 2)
+- 📄 `raw/security/kisa-2026-12-17.md` 보관, [[보안공지-2026-12]]에 요약 추가. 🧠 등급은 자동 분석(security_watch.py).
+
 ## [2026-12-16] 자료넣기 | KISA 12-15 원문 보강 + W51 누락분 대조 (naver 12-14~16)
 - 📄 `raw/security/kisa-2026-12-15.md`: 자동 분석 실패 3건을 원문으로 채움 — [[보안공지-2026-12]] §12-15에 SolarWinds Web Help Desk CVE 3건·Apache HTTP Server CVE 4건 표, 11-13 해결선 2.4.71 → 2.4.72 재공지(재패치 규칙), 침해사고 점검 권고(PDF 본문 미수집 ⚠), 의외의 연결점·위키화 대조, takeaway 1줄 추가.
 - 📄 `raw/ai-digest/naver-2026-12-14/15/16.md` 전체 대조: [[AI-주간-소식-2026-W51]]에 누락분 W51-31~40 추가(Claude 출시 타임라인·스킬/플러그인 보안 스캔, Risk Report·IPO, 한컴 Agentic OS, Gartner 앱 40%, OpenAI코리아×삼성SDS, Search Console AI Overviews·GAIO, 국가대표 AI 5개팀·징벌적 손배, DOJ 실행 기록) + 보안공지 연결 절, takeaway 6번.
