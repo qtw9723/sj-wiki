@@ -5,7 +5,7 @@ tags: [프로젝트, 포트폴리오, 보안설계, 의사결정, 멀티허브, 
 sources: ["raw/smarthub-모듈-보안-레벨-설계-세션-2026-11-09.md (설계 세션 사용자 발화 원문·검색 요지)", "웹 리서치(Kubernetes Pod Security Standards, Android protectionLevel, 데이터 분류 4단계, Grafana 플러그인 서명, Home Assistant 품질 등급, GitHub Danger Zone)", "저장소 qtw9723/smarthub docs/superpowers/specs/2026-11-09-module-security-levels-design.md"]
 status: 배포·실측 완료(2026-11-09, PR #58)
 created: 2026-11-09
-updated: 2026-12-23
+updated: 2026-12-30
 ---
 
 > [!tip] 핵심 takeaway (포트폴리오 관점)
@@ -176,7 +176,7 @@ updated: 2026-12-23
 - [[delivery-smarthub]] — SmartHub 본 페이지(모듈 레지스트리·허브 구조)
 - [[websdk-test]] — `requiresPassword` 첫 사례(봇 API 키 저장)
 - [[보안-취약점-공지-모음]] · [[보안공지-2026-11]] — 같은 날 KISA 공지와의 연결(fail-safe·무차별 대입·단일 인증), 11-12 중요 기능 인증 누락 ↔ 확인된 예외·제한 없는 자원 할당 ↔ 비용 모듈, 11-25 원격 지원 도구 KEV 2건 ↔ L3 실제 표적
-- [[보안공지-2026-12]] — 12-03 HPE COP 하드코딩 자격 증명 3건·대체 경로 인증 우회 4건 ↔ 체크리스트 "하드코딩"·"예외 경로" · 12-07 인증 누락 2건·라이브러리(Spring LDAP) 하드코딩 자격 증명·원격 지원 도구 세 번째(TeamViewer)
+- [[보안공지-2026-12]] — 12-03 HPE COP 하드코딩 자격 증명 3건·대체 경로 인증 우회 4건 ↔ 체크리스트 "하드코딩"·"예외 경로" · 12-07 인증 누락 2건·라이브러리(Spring LDAP) 하드코딩 자격 증명·원격 지원 도구 세 번째(TeamViewer) · 12-30 Webmin 인증 결함·MongoDB Ops Manager = 관리 평면 두 건(마스터 키 경로 우선 적용 원칙 재확인, 인증 절차 자체 결함은 로그인 실패 제한으로 못 막음)
 - [[AI-주간-소식-2026-W46]] — 자동화 통제 실패 비용(W46-09) ↔ L3
 - [[mailer|CS SmartHub]] · [[Supabase-RLS-정책]] · [[Kubernetes-기초]] · [[프로젝트-포트폴리오]] · [[내-프로필]]
 - [[보안-대응-PHP2Shell-Node-2026-10]] — 실제 취약점 분석·전수조사·패치 경험 = 레벨별 격리·패치 우선순위 정책의 현실 근거 (🧠 건강검진 연결 제안 채택, 2026-11-10)
