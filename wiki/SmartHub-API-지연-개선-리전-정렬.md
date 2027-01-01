@@ -5,7 +5,7 @@ tags: [프로젝트, 포트폴리오, 성능, 진단, vercel, supabase, 서버�
 sources: ["2026-11-12 Claude Code 세션(keep-alive 질문 → 원인 후보 정리 → 리전 진단·적용·실측)", "저장소 qtw9723/smarthub PR #79(vercel.json regions)·PR #80(docs/perf/2026-11-12-vercel-region.md, scripts/bench-ttfb.sh)"]
 status: 배포 완료(2026-11-12, PR #79 리전·#81 병렬화)
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2027-01-01
 ---
 
 > [!tip] 핵심 takeaway (포트폴리오 관점)
@@ -112,3 +112,4 @@ updated: 2026-11-12
 - [[delivery-smarthub]] — SmartHub 본 페이지 · [[SmartHub-모듈-보안-레벨-설계]] — 같은 프로젝트의 다른 의사결정 기록
 - [[led-quiz]] — 이미 `hnd1`로 맞춰 둔 비교 대상 · [[parking]] — 공유 Supabase
 - [[프로젝트-포트폴리오]]
+- [[보안공지-2026-12]] — 🧠 12-31 PgBouncer 취약점 8건(인증 결함 3건 포함) ↔ §1의 "직접 연결이면 커넥션 풀러가 답". 풀러를 직접 띄우면 DB 로그인을 받는 관문이 하나 늘고 패치도 내 몫이 된다. Supavisor는 다른 제품이라 이번 CVE와는 별개 (2027-01-01)
